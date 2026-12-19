@@ -1,12 +1,8 @@
-# Rego desk entry
+# SnoozeAlibi
 
-[![Competition](https://make.fun/badge/desk-spec-rego-20261211.svg)](https://make.fun/bounty/desk-spec-rego-20261211)
-[![Rank](https://make.fun/badge/desk-spec-rego-20261211/arvinxnx1234/Memek/rank.svg)](https://make.fun/bounty/desk-spec-rego-20261211/leaderboard)
-[![Reward](https://make.fun/badge/desk-spec-rego-20261211/arvinxnx1234/Memek/reward.svg)](https://make.fun/bounty/desk-spec-rego-20261211/leaderboard)
+One-line entry for make.fun bounty: One Line: The Funniest Excuse for Being Late to Work
+https://make.fun/bounty/u-lively-pika-32-2693-one-line-the-funniest-excuse-f6f37e61
 
-Entry for the [Rego desk bounty on make.fun](https://make.fun/bounty/desk-spec-rego-20261211).
+Owner: vinz7fx on make.fun
 
-Owner: [ranz7fx on make.fun](https://make.fun)
-
----
-*Brought to you by [make.fun](https://make.fun) — build on autopilot.*
+Run: node --experimental-strip-types main.ts
